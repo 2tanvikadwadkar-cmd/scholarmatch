@@ -1,0 +1,426 @@
+{
+  "_readme": "Starter dataset of 10 real schemes. Every rule was checked against the source_url on last_verified. Deadlines change every year, so they are left empty (null) until the team checks the portal. Add more schemes by copying one block. Run 'python database/seed.py' after every change.",
+  "schemes": [
+    {
+      "scheme_id": "CSSS-PMUSP",
+      "provider_type": "Central",
+      "provider_name": "Ministry of Education (Department of Higher Education)",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/CSSS_GUIDLINES_06022024.pdf",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["marksheet", "income_certificate", "aadhaar", "bank_passbook", "admission_proof"],
+      "rules": {
+        "states": [],
+        "max_income": 450000,
+        "categories": [],
+        "genders": [],
+        "course_levels": ["UG", "PG"],
+        "streams": [],
+        "min_marks": 80,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "PM-USP Central Sector Scholarship for College and University Students",
+          "summary": "Merit-cum-means scholarship for regular college students who scored in the top 20% of their Class 12 board.",
+          "amount": "Rs 12,000 to Rs 20,000 per year",
+          "notes": "Top 20 percentile of your Class 12 board (marks used here as an approximation). Not for diploma courses. Cannot be combined with another scholarship."
+        },
+        "hi": {
+          "name": "पीएम-यूएसपी केंद्रीय क्षेत्र छात्रवृत्ति (कॉलेज और विश्वविद्यालय छात्र)",
+          "summary": "उन नियमित कॉलेज छात्रों के लिए योग्यता-सह-साधन छात्रवृत्ति, जो कक्षा 12 बोर्ड में शीर्ष 20% में रहे।",
+          "amount": "₹12,000 से ₹20,000 प्रति वर्ष",
+          "notes": "कक्षा 12 बोर्ड के शीर्ष 20 पर्सेंटाइल में होना चाहिए (यहाँ अंकों से अनुमान)। डिप्लोमा कोर्स के लिए नहीं। किसी अन्य छात्रवृत्ति के साथ नहीं मिल सकती।"
+        },
+        "mr": {
+          "name": "पीएम-यूएसपी केंद्रीय क्षेत्र शिष्यवृत्ती (महाविद्यालय व विद्यापीठ विद्यार्थी)",
+          "summary": "बारावी बोर्डात पहिल्या 20% मध्ये आलेल्या नियमित महाविद्यालयीन विद्यार्थ्यांसाठी गुणवत्ता-सह-आर्थिक शिष्यवृत्ती.",
+          "amount": "दरवर्षी ₹12,000 ते ₹20,000",
+          "notes": "बारावी बोर्डाच्या पहिल्या 20 पर्सेंटाइलमध्ये असणे आवश्यक (येथे गुणांवरून अंदाज). डिप्लोमा अभ्यासक्रमांसाठी नाही. दुसऱ्या शिष्यवृत्तीसोबत मिळत नाही."
+        }
+      }
+    },
+    {
+      "scheme_id": "AICTE-PRAGATI",
+      "provider_type": "Central",
+      "provider_name": "AICTE, Ministry of Education",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://www.myscheme.gov.in/schemes/psgs-deg",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["marksheet", "income_certificate", "aadhaar", "bank_passbook", "admission_proof", "fee_receipt"],
+      "rules": {
+        "states": [],
+        "max_income": 800000,
+        "categories": [],
+        "genders": ["Female"],
+        "course_levels": ["Diploma", "UG"],
+        "streams": ["Engineering"],
+        "min_marks": null,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": true
+      },
+      "text": {
+        "en": {
+          "name": "AICTE Pragati Scholarship for Girl Students",
+          "summary": "For girls starting a technical degree or diploma at an AICTE-approved institute.",
+          "amount": "Rs 50,000 per year",
+          "notes": "First year, or second year through lateral entry. At most two girls per family."
+        },
+        "hi": {
+          "name": "एआईसीटीई प्रगति छात्रवृत्ति (छात्राओं के लिए)",
+          "summary": "एआईसीटीई-मान्यता प्राप्त संस्थान में तकनीकी डिग्री या डिप्लोमा शुरू करने वाली छात्राओं के लिए।",
+          "amount": "₹50,000 प्रति वर्ष",
+          "notes": "पहला वर्ष, या लेटरल एंट्री से दूसरा वर्ष। एक परिवार से अधिकतम दो बेटियाँ।"
+        },
+        "mr": {
+          "name": "एआयसीटीई प्रगती शिष्यवृत्ती (विद्यार्थिनींसाठी)",
+          "summary": "एआयसीटीई-मान्यताप्राप्त संस्थेत तांत्रिक पदवी किंवा पदविका सुरू करणाऱ्या मुलींसाठी.",
+          "amount": "दरवर्षी ₹50,000",
+          "notes": "पहिले वर्ष, किंवा लॅटरल एंट्रीने दुसरे वर्ष. एका कुटुंबातून जास्तीत जास्त दोन मुली."
+        }
+      }
+    },
+    {
+      "scheme_id": "AICTE-SAKSHAM",
+      "provider_type": "Central",
+      "provider_name": "AICTE, Ministry of Education",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://myscheme.gov.in/schemes/sak-deg",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["disability_certificate", "marksheet", "income_certificate", "aadhaar", "bank_passbook", "admission_proof"],
+      "rules": {
+        "states": [],
+        "max_income": 800000,
+        "categories": [],
+        "genders": [],
+        "course_levels": ["Diploma", "UG"],
+        "streams": ["Engineering"],
+        "min_marks": null,
+        "minority_only": false,
+        "pwd_only": true,
+        "first_year_only": true
+      },
+      "text": {
+        "en": {
+          "name": "AICTE Saksham Scholarship for Specially-Abled Students",
+          "summary": "For students with 40% or more disability starting a technical degree or diploma.",
+          "amount": "Rs 50,000 per year",
+          "notes": "First year, or second year through lateral entry, at an AICTE-approved institute."
+        },
+        "hi": {
+          "name": "एआईसीटीई सक्षम छात्रवृत्ति (दिव्यांग छात्रों के लिए)",
+          "summary": "40% या उससे अधिक दिव्यांगता वाले छात्रों के लिए, जो तकनीकी डिग्री या डिप्लोमा शुरू कर रहे हैं।",
+          "amount": "₹50,000 प्रति वर्ष",
+          "notes": "एआईसीटीई-मान्यता प्राप्त संस्थान में पहला वर्ष, या लेटरल एंट्री से दूसरा वर्ष।"
+        },
+        "mr": {
+          "name": "एआयसीटीई सक्षम शिष्यवृत्ती (दिव्यांग विद्यार्थ्यांसाठी)",
+          "summary": "40% किंवा अधिक दिव्यांगत्व असलेल्या, तांत्रिक पदवी किंवा पदविका सुरू करणाऱ्या विद्यार्थ्यांसाठी.",
+          "amount": "दरवर्षी ₹50,000",
+          "notes": "एआयसीटीई-मान्यताप्राप्त संस्थेत पहिले वर्ष, किंवा लॅटरल एंट्रीने दुसरे वर्ष."
+        }
+      }
+    },
+    {
+      "scheme_id": "PMS-SC",
+      "provider_type": "Central",
+      "provider_name": "Ministry of Social Justice and Empowerment (through your state)",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://www.myscheme.gov.in/schemes/pmssc",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["caste_certificate", "income_certificate", "marksheet", "aadhaar", "bank_passbook", "admission_proof", "fee_receipt"],
+      "rules": {
+        "states": [],
+        "max_income": 250000,
+        "categories": ["SC"],
+        "genders": [],
+        "course_levels": ["Class 11-12", "Diploma", "UG", "PG", "PhD"],
+        "streams": [],
+        "min_marks": null,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "Post-Matric Scholarship for Scheduled Caste Students",
+          "summary": "Pays course fees and a monthly allowance for SC students after Class 10.",
+          "amount": "Course fees plus a maintenance allowance (depends on the course)",
+          "notes": "Run by your state. In Maharashtra, apply on the MahaDBT portal instead of NSP. A higher income limit has been proposed; check the portal."
+        },
+        "hi": {
+          "name": "अनुसूचित जाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+          "summary": "कक्षा 10 के बाद एससी छात्रों के लिए कोर्स फीस और मासिक भत्ता।",
+          "amount": "कोर्स फीस और रखरखाव भत्ता (कोर्स पर निर्भर)",
+          "notes": "आपके राज्य द्वारा चलाई जाती है। महाराष्ट्र में एनएसपी के बजाय महाडीबीटी पोर्टल पर आवेदन करें। आय सीमा बढ़ाने का प्रस्ताव है; पोर्टल देखें।"
+        },
+        "mr": {
+          "name": "अनुसूचित जातीच्या विद्यार्थ्यांसाठी मॅट्रिकोत्तर शिष्यवृत्ती",
+          "summary": "दहावीनंतर अनुसूचित जातीच्या विद्यार्थ्यांसाठी अभ्यासक्रम शुल्क आणि मासिक भत्ता.",
+          "amount": "अभ्यासक्रम शुल्क व निर्वाह भत्ता (अभ्यासक्रमानुसार)",
+          "notes": "तुमच्या राज्यामार्फत राबवली जाते. महाराष्ट्रात एनएसपीऐवजी महाडीबीटी पोर्टलवर अर्ज करा. उत्पन्न मर्यादा वाढवण्याचा प्रस्ताव आहे; पोर्टल तपासा."
+        }
+      }
+    },
+    {
+      "scheme_id": "PRE-SC",
+      "provider_type": "Central",
+      "provider_name": "Ministry of Social Justice and Empowerment (through your state)",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://myscheme.gov.in/schemes/pre-sc",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["caste_certificate", "income_certificate", "marksheet", "aadhaar", "bank_passbook"],
+      "rules": {
+        "states": [],
+        "max_income": 250000,
+        "categories": ["SC"],
+        "genders": [],
+        "course_levels": ["Class 9-10"],
+        "streams": [],
+        "min_marks": null,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "Pre-Matric Scholarship for Scheduled Caste Students (Class 9-10)",
+          "summary": "Support for SC students in Class 9 and 10 at a recognised school.",
+          "amount": "Monthly allowance plus a yearly grant (depends on day scholar or hosteller)",
+          "notes": "Must be a regular, full-time student in a government-recognised school."
+        },
+        "hi": {
+          "name": "अनुसूचित जाति छात्रों के लिए प्री-मैट्रिक छात्रवृत्ति (कक्षा 9-10)",
+          "summary": "मान्यता प्राप्त स्कूल में कक्षा 9 और 10 के एससी छात्रों के लिए सहायता।",
+          "amount": "मासिक भत्ता और वार्षिक अनुदान (डे स्कॉलर या हॉस्टलर पर निर्भर)",
+          "notes": "सरकार-मान्यता प्राप्त स्कूल में नियमित, पूर्णकालिक छात्र होना चाहिए।"
+        },
+        "mr": {
+          "name": "अनुसूचित जातीच्या विद्यार्थ्यांसाठी मॅट्रिकपूर्व शिष्यवृत्ती (इयत्ता 9-10)",
+          "summary": "मान्यताप्राप्त शाळेतील नववी व दहावीच्या अनुसूचित जातीच्या विद्यार्थ्यांसाठी मदत.",
+          "amount": "मासिक भत्ता व वार्षिक अनुदान (दैनंदिन किंवा वसतिगृह विद्यार्थ्यानुसार)",
+          "notes": "शासनमान्य शाळेत नियमित, पूर्णवेळ विद्यार्थी असणे आवश्यक."
+        }
+      }
+    },
+    {
+      "scheme_id": "PMS-MINORITY",
+      "provider_type": "Central",
+      "provider_name": "Ministry of Minority Affairs",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://www.myscheme.gov.in/schemes/postsm",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["income_certificate", "marksheet", "aadhaar", "bank_passbook", "admission_proof", "fee_receipt"],
+      "rules": {
+        "states": [],
+        "max_income": 200000,
+        "categories": [],
+        "genders": [],
+        "course_levels": ["Class 11-12", "Diploma", "UG", "PG", "PhD"],
+        "streams": [],
+        "min_marks": 50,
+        "minority_only": true,
+        "pwd_only": false,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "Post-Matric Scholarship for Minorities",
+          "summary": "For Muslim, Christian, Sikh, Buddhist, Jain and Parsi students from Class 11 to PhD.",
+          "amount": "Admission and tuition fees plus a maintenance allowance (depends on the course)",
+          "notes": "Cannot be combined with another government scholarship. A self-declaration of community is needed."
+        },
+        "hi": {
+          "name": "अल्पसंख्यकों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+          "summary": "कक्षा 11 से पीएचडी तक मुस्लिम, ईसाई, सिख, बौद्ध, जैन और पारसी छात्रों के लिए।",
+          "amount": "प्रवेश और ट्यूशन फीस तथा रखरखाव भत्ता (कोर्स पर निर्भर)",
+          "notes": "किसी अन्य सरकारी छात्रवृत्ति के साथ नहीं मिल सकती। समुदाय का स्व-घोषणा पत्र आवश्यक है।"
+        },
+        "mr": {
+          "name": "अल्पसंख्याकांसाठी मॅट्रिकोत्तर शिष्यवृत्ती",
+          "summary": "अकरावी ते पीएचडीपर्यंत मुस्लिम, ख्रिश्चन, शीख, बौद्ध, जैन व पारशी विद्यार्थ्यांसाठी.",
+          "amount": "प्रवेश व शिक्षण शुल्क आणि निर्वाह भत्ता (अभ्यासक्रमानुसार)",
+          "notes": "दुसऱ्या शासकीय शिष्यवृत्तीसोबत मिळत नाही. समुदायाचे स्वयंघोषणापत्र आवश्यक."
+        }
+      }
+    },
+    {
+      "scheme_id": "NMMSS",
+      "provider_type": "Central",
+      "provider_name": "Ministry of Education (Department of School Education)",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://dsel.education.gov.in/scheme/nmmss",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["marksheet", "income_certificate", "aadhaar", "bank_passbook", "photo"],
+      "rules": {
+        "states": [],
+        "max_income": 350000,
+        "categories": [],
+        "genders": [],
+        "course_levels": ["Class 9-10"],
+        "streams": [],
+        "min_marks": 55,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "National Means-cum-Merit Scholarship (NMMSS)",
+          "summary": "For government-school students who clear their state's NMMS exam in Class 8. Paid from Class 9 to 12.",
+          "amount": "Rs 12,000 per year",
+          "notes": "You must have cleared the state NMMS selection test in Class 8. Students of Kendriya Vidyalayas, Navodaya, Sainik and private schools are not eligible. 5% marks relaxation for SC/ST."
+        },
+        "hi": {
+          "name": "राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति (एनएमएमएसएस)",
+          "summary": "सरकारी स्कूल के उन छात्रों के लिए जो कक्षा 8 में राज्य की एनएमएमएस परीक्षा पास करते हैं। कक्षा 9 से 12 तक मिलती है।",
+          "amount": "₹12,000 प्रति वर्ष",
+          "notes": "कक्षा 8 में राज्य की एनएमएमएस चयन परीक्षा पास होनी चाहिए। केवी, नवोदय, सैनिक और निजी स्कूलों के छात्र पात्र नहीं। एससी/एसटी के लिए 5% अंकों की छूट।"
+        },
+        "mr": {
+          "name": "राष्ट्रीय आर्थिक दुर्बल घटक गुणवत्ता शिष्यवृत्ती (एनएमएमएसएस)",
+          "summary": "आठवीत राज्याची एनएमएमएस परीक्षा उत्तीर्ण होणाऱ्या शासकीय शाळेतील विद्यार्थ्यांसाठी. नववी ते बारावीपर्यंत मिळते.",
+          "amount": "दरवर्षी ₹12,000",
+          "notes": "आठवीत राज्याची एनएमएमएस निवड परीक्षा उत्तीर्ण असणे आवश्यक. केंद्रीय विद्यालय, नवोदय, सैनिक व खाजगी शाळांचे विद्यार्थी पात्र नाहीत. अनुसूचित जाती/जमातीसाठी 5% गुणांची सवलत."
+        }
+      }
+    },
+    {
+      "scheme_id": "PMS-PWD",
+      "_todo": "Backend 1: replace source_url with the official NSP or DEPwD guideline page and re-check the rules.",
+      "provider_type": "Central",
+      "provider_name": "Department of Empowerment of Persons with Disabilities",
+      "apply_url": "https://scholarships.gov.in/",
+      "source_url": "https://school.careers360.com/articles/central-government-scholarship-india",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["disability_certificate", "income_certificate", "marksheet", "aadhaar", "bank_passbook", "admission_proof"],
+      "rules": {
+        "states": [],
+        "max_income": 250000,
+        "categories": [],
+        "genders": [],
+        "course_levels": ["Class 11-12", "Diploma", "UG", "PG", "PhD"],
+        "streams": [],
+        "min_marks": null,
+        "minority_only": false,
+        "pwd_only": true,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "Post-Matric Scholarship for Students with Disabilities",
+          "summary": "For students with more than 40% disability studying after Class 10.",
+          "amount": "Maintenance allowance, fees and disability allowances (depends on the course)",
+          "notes": "Check the full details on the NSP portal before applying."
+        },
+        "hi": {
+          "name": "दिव्यांग छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+          "summary": "कक्षा 10 के बाद पढ़ रहे 40% से अधिक दिव्यांगता वाले छात्रों के लिए।",
+          "amount": "रखरखाव भत्ता, फीस और दिव्यांगता भत्ते (कोर्स पर निर्भर)",
+          "notes": "विवरण एनएसपी पोर्टल पर अवश्य जाँचें।"
+        },
+        "mr": {
+          "name": "दिव्यांग विद्यार्थ्यांसाठी मॅट्रिकोत्तर शिष्यवृत्ती",
+          "summary": "दहावीनंतर शिकणाऱ्या 40% पेक्षा अधिक दिव्यांगत्व असलेल्या विद्यार्थ्यांसाठी.",
+          "amount": "निर्वाह भत्ता, शुल्क व दिव्यांगत्व भत्ते (अभ्यासक्रमानुसार)",
+          "notes": "तपशील एनएसपी पोर्टलवर नक्की तपासा."
+        }
+      }
+    },
+    {
+      "scheme_id": "MH-RCSM-EBC",
+      "provider_type": "State",
+      "provider_name": "Government of Maharashtra (DTE / DHE)",
+      "apply_url": "https://mahadbt.maharashtra.gov.in/",
+      "source_url": "https://www.xavier.ac.in/pdf/Scholarship/Academics/Mahadbt%20notice.pdf",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["income_certificate", "domicile_certificate", "marksheet", "aadhaar", "bank_passbook", "admission_proof", "fee_receipt"],
+      "rules": {
+        "states": ["Maharashtra"],
+        "max_income": 800000,
+        "categories": ["General", "EWS"],
+        "genders": [],
+        "course_levels": ["Diploma", "UG", "PG"],
+        "streams": [],
+        "min_marks": null,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": false
+      },
+      "text": {
+        "en": {
+          "name": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti (EBC)",
+          "summary": "Maharashtra tuition-fee reimbursement for open-category and economically weaker students.",
+          "amount": "50% to 100% of tuition fees (depends on income, course and gender)",
+          "notes": "Usually needs admission through the CAP round. At most two children per family. Tehsildar income certificate and Maharashtra domicile needed. SEBC students are also covered."
+        },
+        "hi": {
+          "name": "राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क शिष्यवृत्ति (ईबीसी)",
+          "summary": "महाराष्ट्र में खुली श्रेणी और आर्थिक रूप से कमजोर छात्रों के लिए ट्यूशन फीस की प्रतिपूर्ति।",
+          "amount": "ट्यूशन फीस का 50% से 100% (आय, कोर्स और लिंग पर निर्भर)",
+          "notes": "आमतौर पर कैप राउंड से प्रवेश ज़रूरी। एक परिवार से अधिकतम दो बच्चे। तहसीलदार का आय प्रमाणपत्र और महाराष्ट्र अधिवास प्रमाणपत्र आवश्यक।"
+        },
+        "mr": {
+          "name": "राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क शिष्यवृत्ती योजना (ईबीसी)",
+          "summary": "महाराष्ट्रातील खुल्या प्रवर्गातील व आर्थिकदृष्ट्या दुर्बल विद्यार्थ्यांसाठी शिक्षण शुल्क प्रतिपूर्ती.",
+          "amount": "शिक्षण शुल्काच्या 50% ते 100% (उत्पन्न, अभ्यासक्रम व लिंगानुसार)",
+          "notes": "साधारणपणे कॅप फेरीतून प्रवेश आवश्यक. एका कुटुंबातून जास्तीत जास्त दोन मुले. तहसीलदारांचा उत्पन्न दाखला व महाराष्ट्र अधिवास प्रमाणपत्र आवश्यक."
+        }
+      }
+    },
+    {
+      "scheme_id": "RF-UG",
+      "provider_type": "Private",
+      "provider_name": "Reliance Foundation",
+      "apply_url": "https://scholarships.reliancefoundation.org/UG_Scholarship.aspx",
+      "source_url": "https://www.scholarships.reliancefoundation.org/assets/pdf/UG_FAQ.pdf",
+      "deadline": null,
+      "last_verified": "2026-11-28",
+      "documents": ["marksheet", "income_certificate", "admission_proof", "aadhaar", "photo"],
+      "rules": {
+        "states": [],
+        "max_income": 1500000,
+        "categories": [],
+        "genders": [],
+        "course_levels": ["UG"],
+        "streams": [],
+        "min_marks": 60,
+        "minority_only": false,
+        "pwd_only": false,
+        "first_year_only": true
+      },
+      "text": {
+        "en": {
+          "name": "Reliance Foundation Undergraduate Scholarship",
+          "summary": "Merit-cum-means scholarship for first-year students in any full-time degree course.",
+          "amount": "Up to Rs 2,00,000 over the whole degree",
+          "notes": "A 60-minute online aptitude test is compulsory. Preference to family income below Rs 2.5 lakh."
+        },
+        "hi": {
+          "name": "रिलायंस फाउंडेशन स्नातक छात्रवृत्ति",
+          "summary": "किसी भी पूर्णकालिक डिग्री कोर्स के पहले वर्ष के छात्रों के लिए योग्यता-सह-साधन छात्रवृत्ति।",
+          "amount": "पूरी डिग्री में ₹2,00,000 तक",
+          "notes": "60 मिनट की ऑनलाइन एप्टीट्यूड परीक्षा अनिवार्य है। ₹2.5 लाख से कम पारिवारिक आय को प्राथमिकता।"
+        },
+        "mr": {
+          "name": "रिलायन्स फाउंडेशन पदवीपूर्व शिष्यवृत्ती",
+          "summary": "कोणत्याही पूर्णवेळ पदवी अभ्यासक्रमाच्या पहिल्या वर्षाच्या विद्यार्थ्यांसाठी गुणवत्ता-सह-आर्थिक शिष्यवृत्ती.",
+          "amount": "संपूर्ण पदवीसाठी ₹2,00,000 पर्यंत",
+          "notes": "60 मिनिटांची ऑनलाइन अभियोग्यता चाचणी अनिवार्य. ₹2.5 लाखांपेक्षा कमी कौटुंबिक उत्पन्नाला प्राधान्य."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# The database is built from schemes.json by database/seed.py, so it isn't committed.
+database/*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit these)
+.env

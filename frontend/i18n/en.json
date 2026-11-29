@@ -1,0 +1,105 @@
+{
+  "nav": { "home": "Home", "find": "Find Scholarships", "documents": "Documents", "about": "About", "language": "Language" },
+  "hero": {
+    "eyebrow": "Your future starts here",
+    "title": "Find Scholarships. Achieve Your Dreams.",
+    "subtitle": "Answer a few questions and see the scholarships you may be eligible for, with documents needed and official links to apply.",
+    "cta": "Find My Scholarship",
+    "privacy": "No login. Nothing you enter is saved."
+  },
+  "form": {
+    "title": "Find Your Scholarship",
+    "subtitle": "Enter your details to discover possible matches.",
+    "choose": "Select",
+    "state": "Your State",
+    "income": "Annual Family Income (₹)",
+    "category": "Category",
+    "gender": "Gender",
+    "course_level": "Your Course",
+    "stream": "Stream",
+    "marks": "Previous Exam Marks (%)",
+    "first_year": "I am in the first year of my course",
+    "minority": "I belong to a minority community (Muslim, Christian, Sikh, Buddhist, Jain, Parsi)",
+    "pwd": "I have a disability of 40% or more",
+    "submit": "Find Scholarships",
+    "searching": "Searching...",
+    "lakh": "lakh"
+  },
+  "options": {
+    "category": { "General": "General", "EWS": "EWS", "OBC": "OBC", "SC": "SC", "ST": "ST" },
+    "gender": { "Female": "Female", "Male": "Male", "Other": "Other" },
+    "course": {
+      "Class 9-10": "Class 9-10", "Class 11-12": "Class 11-12", "Diploma": "Diploma / Polytechnic",
+      "UG": "Undergraduate (BA, BSc, BCom, BE, BTech...)", "PG": "Postgraduate (MA, MSc, MTech...)", "PhD": "PhD"
+    },
+    "stream": { "Engineering": "Engineering / Technology", "Medical": "Medical / Health", "Science": "Science", "Commerce": "Commerce", "Arts": "Arts / Humanities", "Other": "Other / Not applicable" }
+  },
+  "ocr": {
+    "intro": "Have your income certificate or marksheet? Upload a clear photo to fill income and marks automatically.",
+    "button": "Upload a photo (optional)",
+    "loading": "Getting the reader ready...",
+    "reading": "Reading your photo. This can take up to 30 seconds...",
+    "done": "Filled in what we could read. Please check the numbers before searching.",
+    "nothing": "Couldn't find income or marks in this photo. Please type them in.",
+    "failed": "Couldn't read the photo. Please type the values in."
+  },
+  "results": {
+    "title": "Your Scholarship Results",
+    "empty": "Submit your details to see possible matches.",
+    "disclaimer": "Verify eligibility on the official portal before applying. Rules and dates can change every year.",
+    "count": "You may be eligible for {n} scholarships",
+    "none": "No exact matches yet. Look at the 'almost eligible' list below, and check your details.",
+    "near_miss_title": "Almost eligible ({n})",
+    "near_miss_intro": "You miss each of these by one rule. If your details change, check again.",
+    "deadline": "Last date: {date}",
+    "deadline_unknown": "Last date: check the official portal for this year's dates",
+    "why": "Why you match",
+    "why_almost": "What you're missing",
+    "also_check": "Also check:",
+    "documents": "Documents needed",
+    "next_steps": "Next steps",
+    "apply": "Apply on official portal",
+    "listen": "Listen",
+    "source": "Source (checked {date})"
+  },
+  "status": { "open": "Open", "closing_soon": "Closing soon", "closed": "Closed for this year", "check_portal": "Check dates" },
+  "provider": { "Central": "Central Govt", "State": "State Govt", "Private": "Private" },
+  "portals": { "nsp": "the National Scholarship Portal (NSP)", "mahadbt": "the MahaDBT portal" },
+  "steps": {
+    "one": "Get the documents listed above ready (scans or clear photos).",
+    "two": "Register and apply on {portal}.",
+    "three": "Submit before the last date and save your application number."
+  },
+  "docs": {
+    "income_certificate": "Income Certificate",
+    "caste_certificate": "Caste Certificate",
+    "domicile_certificate": "Domicile Certificate",
+    "marksheet": "Previous Year Marksheet",
+    "aadhaar": "Aadhaar Card",
+    "bank_passbook": "Bank Passbook (Aadhaar-linked account)",
+    "photo": "Passport Size Photograph",
+    "admission_proof": "Admission Letter / Bonafide Certificate",
+    "fee_receipt": "Fee Receipt",
+    "disability_certificate": "Disability Certificate (40% or more)"
+  },
+  "checklist": {
+    "title": "Document Checklist",
+    "intro_default": "Keep your important documents ready for scholarship applications.",
+    "intro_results": "These are the documents your matched scholarships ask for.",
+    "progress": "{done} of {total} documents ready",
+    "reset": "Reset Checklist"
+  },
+  "about": {
+    "title": "About ScholarMatch",
+    "p1": "Many students miss scholarships simply because they never hear of them. ScholarMatch checks your details against central, state and private scholarship rules in seconds.",
+    "p2": "Every scholarship comes from its official source, with a link so you can check it yourself. We show what you may be eligible for; the official portal makes the final decision.",
+    "p3": "Privacy: there is no login, and nothing you type is stored. Photos you upload are read on your own device and never sent anywhere."
+  },
+  "footer": { "text": "Made by students, for students. Always verify on the official portal." },
+  "speech": { "no_voice": "Your device has no voice for this language. Try English, or use Chrome on Android." },
+  "errors": {
+    "fields": "Please fill in the highlighted fields.",
+    "too_many": "Too many searches. Please wait a minute.",
+    "server": "Something went wrong. Please try again."
+  }
+}

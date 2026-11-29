@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScholarMatch – Find scholarships you qualify for</title>
+  <meta name="description" content="Answer a few questions and see the scholarships you may be eligible for, with documents and official links.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="navbar">
+    <a class="brand" href="#home">🎓 <span>ScholarMatch</span></a>
+    <nav class="nav-links">
+      <a href="#home" data-i18n="nav.home">Home</a>
+      <a href="#find" data-i18n="nav.find">Find Scholarships</a>
+      <a href="#documents" data-i18n="nav.documents">Documents</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+    </nav>
+    <label class="lang-switch">
+      <span class="sr-only" data-i18n="nav.language">Language</span>
+      <select id="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="hi">हिंदी</option>
+        <option value="mr">मराठी</option>
+      </select>
+    </label>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Your future starts here</p>
+    <h1 data-i18n="hero.title">Find Scholarships. Achieve Your Dreams.</h1>
+    <p class="hero-sub" data-i18n="hero.subtitle">Answer a few questions and see the scholarships you may be eligible for, with documents needed and official links to apply.</p>
+    <a class="btn btn-light" href="#find" data-i18n="hero.cta">Find My Scholarship</a>
+    <p class="hero-note" data-i18n="hero.privacy">No login. Nothing you enter is saved.</p>
+  </section>
+
+  <main>
+    <!-- ============ FORM ============ -->
+    <section class="card" id="find">
+      <h2 data-i18n="form.title">Find Your Scholarship</h2>
+      <p class="muted" data-i18n="form.subtitle">Enter your details to discover possible matches.</p>
+
+      <div class="ocr-box">
+        <p data-i18n="ocr.intro">Have your income certificate or marksheet? Upload a clear photo to fill income and marks automatically.</p>
+        <label class="btn btn-outline">
+          <span data-i18n="ocr.button">Upload a photo (optional)</span>
+          <input type="file" id="ocr-file" accept="image/*" hidden>
+        </label>
+        <p id="ocr-status" class="muted small" role="status"></p>
+      </div>
+
+      <form id="profile-form" novalidate>
+        <div class="grid">
+          <label class="field">
+            <span data-i18n="form.state">Your State</span>
+            <select name="state" required>
+              <option value="" data-i18n="form.choose">Select</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.income">Annual Family Income (₹)</span>
+            <input type="number" name="income" min="0" step="1000" inputmode="numeric" required placeholder="200000">
+            <small class="hint" id="income-words"></small>
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.category">Category</span>
+            <select name="category" required>
+              <option value="" data-i18n="form.choose">Select</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.gender">Gender</span>
+            <select name="gender" required>
+              <option value="" data-i18n="form.choose">Select</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.course_level">Your Course</span>
+            <select name="course_level" required>
+              <option value="" data-i18n="form.choose">Select</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.stream">Stream</span>
+            <select name="stream" required>
+              <option value="" data-i18n="form.choose">Select</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span data-i18n="form.marks">Previous Exam Marks (%)</span>
+            <input type="number" name="marks" min="0" max="100" step="0.1" inputmode="decimal" required placeholder="80">
+          </label>
+        </div>
+
+        <fieldset class="toggles">
+          <label class="toggle"><input type="checkbox" name="first_year"> <span data-i18n="form.first_year">I am in the first year of my course</span></label>
+          <label class="toggle"><input type="checkbox" name="minority"> <span data-i18n="form.minority">I belong to a minority community (Muslim, Christian, Sikh, Buddhist, Jain, Parsi)</span></label>
+          <label class="toggle"><input type="checkbox" name="pwd"> <span data-i18n="form.pwd">I have a disability of 40% or more</span></label>
+        </fieldset>
+
+        <p id="form-error" class="error" role="alert"></p>
+        <button type="submit" class="btn btn-primary btn-wide" id="submit-btn" data-i18n="form.submit">Find Scholarships</button>
+      </form>
+    </section>
+
+    <!-- ============ RESULTS ============ -->
+    <section class="card" id="results">
+      <h2 data-i18n="results.title">Your Scholarship Results</h2>
+      <p class="muted" id="results-summary" data-i18n="results.empty">Submit your details to see possible matches.</p>
+      <p class="disclaimer" id="results-disclaimer" hidden data-i18n="results.disclaimer">Verify eligibility on the official portal before applying. Rules and dates can change every year.</p>
+      <div id="results-list" class="results-list"></div>
+
+      <details id="near-miss-box" class="near-miss" hidden>
+        <summary id="near-miss-title"></summary>
+        <p class="muted small" data-i18n="results.near_miss_intro">You miss each of these by one rule. If your details change, check again.</p>
+        <div id="near-miss-list" class="results-list"></div>
+      </details>
+    </section>
+
+    <!-- ============ DOCUMENT CHECKLIST ============ -->
+    <section class="card" id="documents">
+      <h2>📁 <span data-i18n="checklist.title">Document Checklist</span></h2>
+      <p class="muted" id="checklist-intro" data-i18n="checklist.intro_default">Keep your important documents ready for scholarship applications.</p>
+      <div class="progress-row">
+        <strong id="checklist-count"></strong>
+        <span id="checklist-percent"></span>
+      </div>
+      <div class="progress"><div class="progress-bar" id="checklist-bar"></div></div>
+      <ul id="checklist" class="checklist"></ul>
+      <button type="button" class="btn btn-outline" id="checklist-reset" data-i18n="checklist.reset">Reset Checklist</button>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="card" id="about">
+      <h2 data-i18n="about.title">About ScholarMatch</h2>
+      <p data-i18n="about.p1">Many students miss scholarships simply because they never hear of them. ScholarMatch checks your details against central, state and private scholarship rules in seconds.</p>
+      <p data-i18n="about.p2">Every scholarship comes from its official source, with a link so you can check it yourself. We show what you may be eligible for; the official portal makes the final decision.</p>
+      <p data-i18n="about.p3">Privacy: there is no login, and nothing you type is stored. Photos you upload are read on your own device and never sent anywhere.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer.text">Made by students, for students. Always verify on the official portal.</p>
+  </footer>
+
+  <!-- Scripts: order matters. Each file adds functions that the next ones use. -->
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/checklist.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/results.js"></script>
+  <script src="js/ocr.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
